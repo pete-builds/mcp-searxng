@@ -28,7 +28,7 @@ dependencies = [
     "httpx>=0.28.1",
     "uvicorn>=0.54.0",
     "python-dotenv>=1.2.4",
-    "trafilatura>=2.3.1",
+    "trafilatura>=2.4.0",
     # Pinned to an immutable commit tarball until pete-mcp-core is on PyPI.
     # Revert to "pete-mcp-core>=0.1.0" once it publishes.
     "pete-mcp-core @ https://github.com/pete-builds/pete-mcp-core/archive/18f22618723b38493fb20039083c68f014cafb2e.tar.gz",
