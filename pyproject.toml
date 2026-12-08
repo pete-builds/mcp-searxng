@@ -89,9 +89,6 @@ ignore_missing_imports = true
 warn_unused_ignores = true
 
 [tool.pytest.ini_options]
-# src on the path without an install, so assertion-guard collects the merge base
-# against its own source in a separate worktree. CI's install still works alongside.
-pythonpath = ["src"]
 # MCP SDK v2 renamed protocol fields to snake_case and FastMCP 4 keeps the old
 # camelCase reads alive through a deprecation bridge slated for removal. Fail
 # on the warning now, so the bridge's removal can never be the first notice.
