@@ -28,6 +28,6 @@ jobs:
         with:
           # Installed the way CI installs it. PYTHONPATH=$PWD/src puts each worktree's own
           # source first (the guard runs the command inside each worktree), so the install
-          # only supplies dependencies, at every revision.
+          # only supplies dependencies, at every revision. tests/ is what CI runs.
           collect-setup: pip install -e ".[dev]"
-          collect-command: PYTHONPATH="$PWD/src" python -m pytest --collect-only -q -p no:cacheprovider
+          collect-command: PYTHONPATH="$PWD/src" python -m pytest tests/ --collect-only -q -p no:cacheprovider
