@@ -26,7 +26,7 @@ classifiers = [
 dependencies = [
     "fastmcp>=4.2.4,<5",
     "httpx>=0.29.0",
-    "uvicorn>=0.54.0",
+    "uvicorn>=0.55.0",
     "python-dotenv>=1.2.4",
     "trafilatura>=2.4.0",
     # Pinned to an immutable commit tarball until pete-mcp-core is on PyPI.
